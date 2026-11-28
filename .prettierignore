@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build and compilation
+dist/
+dist-ssr/
+build/
+
+# Cache and test coverage
+.vite/
+coverage/
+
+# Environment variables
+.env*
+
+# Package manager lockfiles
+package-lock.json
+
+# Drafts and temporary files
+draft.html

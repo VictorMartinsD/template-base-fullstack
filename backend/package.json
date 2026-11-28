@@ -1,0 +1,47 @@
+{
+  "name": "titulo-backend-do-projeto",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Victor Martins Dias <victormartinsjob@gmail.com> (https://github.com/VictorMartinsD)",
+  "description": "Descrição do pacote backend do projeto.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "rimraf dist && tsc -p tsconfig.json --outDir dist",
+    "start": "node dist/server.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "echo \"No tests configured\"",
+    "check": "npm run lint && prettier --ignore-path ../.gitignore --ignore-path ../.prettierignore --check .",
+    "format": "prettier --ignore-path ../.gitignore --ignore-path ../.prettierignore --write .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "**/*.{js,mjs,ts}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.14.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
+    "rimraf": "^6.1.4",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.74.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

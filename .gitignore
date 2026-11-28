@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build and compilation
+dist/
+dist-ssr/
+build/
+
+# Cache and test coverage
+.vite/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.local
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+~$*.docx
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Drafts and temporary files
+draft.html
